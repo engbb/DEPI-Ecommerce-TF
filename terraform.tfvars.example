@@ -1,0 +1,11 @@
+s3_bucket_name = "name-bucket"
+s3_bucket_path = "S3/path/terraform.tfstate"
+aws_region = "eu-central-1"
+
+
+ecr_repositories = [
+  "name1-service",
+  "name2-service",
+]
+
+db_password = "CHANGE_ME_SECURE_PASSWORD"
